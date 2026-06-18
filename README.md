@@ -40,10 +40,24 @@ qemu-system-x86_64 -cdrom SYOS-1.0.0.iso -m 2G
 ## Project Structure
 
 ```
-SYOS/
-├── sysroot/         Root filesystem
-├── sources/         Source packages
-└── SYOS-1.0.0.iso   Bootable ISO
+cucast/syos
+├── .gitignore             
+├── LICENSE                 
+├── README.md               
+├── patches/
+│   ├── linux/
+│   │   ├── 0001-example-fix.patch
+│   │   └── series
+│   ├── gcc/
+│   │   └── series
+│   ├── glibc/
+│   │   └── series
+│   └── systemd/
+│       └── series
+├── scripts/
+│   └── apply-patches.sh
+├── configs/
+└── docs/
 ```
 
 ---
