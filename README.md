@@ -2,7 +2,7 @@
 
 **GPL License | PRs Welcome**
 
-SYOS is a Linux-compatible operating system crafted entirely from scratch. It serves as an educational platform for delving into operating system internals, toolchain development, and system architecture.
+SYOS is a Linux-compatible operating system built from scratch. Designed for those who demand complete control — for tinkerers, enthusiasts, and anyone who wants to understand every layer of their system.
 
 ---
 
@@ -35,12 +35,6 @@ Test with QEMU:
 qemu-system-x86_64 -cdrom SYOS-1.0.0.iso -m 2G
 ```
 
-Clone and build:
-```bash
-git clone https://github.com/yourusername/SYOS.git
-cd SYOS
-```
-
 ---
 
 ## Project Structure
@@ -54,24 +48,10 @@ SYOS/
 
 ---
 
-## Build Instructions
+## Login
 
-Install dependencies:
-```bash
-sudo apt update
-sudo apt install build-essential bison flex texinfo grub-pc-bin xorriso
-```
-
-Build the system (see project documentation for details).
-
-Test the ISO:
-```bash
-qemu-system-x86_64 -cdrom SYOS-1.0.0.iso -m 2G -nographic
-```
-
-Login:
-- Username: `root`
-- Password: (none, press Enter)
+- Username: `root`  
+- Password: (none, press Enter)  
 
 ---
 
