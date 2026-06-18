@@ -1,0 +1,36 @@
+# 构建产物
+*.iso
+*.img
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.tar.gz
+*.tar.xz
+*.zip
+*.deb
+*.rpm
+
+# 构建目录
+build/
+out/
+tmp/
+obj/
+
+# 源码包
+sources/
+
+# sysroot（暂不上传）
+sysroot/
+sysroot-*
+
+# 系统临时文件
+*~
+*.swp
+.DS_Store
+Thumbs.db
+
+# 旧备份
+old_*/
+backup_*/

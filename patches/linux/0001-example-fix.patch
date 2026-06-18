@@ -1,0 +1,12 @@
+Description: 示例补丁 - 修复编译错误
+Author: SYSPREP <zzw16673508100@outlook.com>
+Origin: self
+Last-Update: 2026-06-19
+
+--- a/example.c
++++ b/example.c
+@@ -1,3 +1,3 @@
+-void foo() {
++void foo(void) {
+     return;
+ }
